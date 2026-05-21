@@ -1,0 +1,50 @@
+# Ignore list for eigenmind-hypothesis repository
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Personal contact info (Pan to fill in)
+CONTACT_INFO_PRIVATE.md
+EMAIL_CONFIG.md
+
+# Draft files that aren't ready
+draft-*.md
+WIP-*.md
+
+# Node modules (if any web development)
+node_modules/
+
+# Python (if any tools)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Test files (unless committed intentionally)
+test-*.md
+*.test.md
+
+# Sensitive testimony that needs redaction
+testimony-private/
+testimony-redacted/
+
+# Backup files
+*.bak
+*.backup
+
+# Archive (moved content)
+archive/
+ARCHIVE/
